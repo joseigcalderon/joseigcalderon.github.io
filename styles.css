@@ -157,3 +157,27 @@ footer ul a:hover{color:var(--accent);}
     grid-template-columns:1fr !important;
   }
 }
+
+.wip-list{display:flex; flex-direction:column;}
+.wip-card{
+  display:block;
+  text-decoration:none;
+  color:inherit;
+  padding:16px 14px;
+  margin:0 -14px;
+  border-radius:4px;
+  transition:background .15s; border-color .15s;
+  border-left:3px solid transparent;
+  padding-left:14px;
+  margin-left:-14px;
+}
+.wip-card:hover{
+  background:color-mix(in srgb, var(--accent) 8%, white);
+  border-left-color:var(--accent);
+}
+.wip-desc{
+  font-size:13px;
+  color:var(--ink-soft);
+  margin-top:4px;
+}
+.wip-title{font-size:1rem; font-weight:500;}
